@@ -118,14 +118,6 @@ img {
   margin-bottom: 0.75rem;
 }
 
-.eyebrow::before {
-  content: "";
-  width: 22px;
-  height: 2px;
-  background: var(--gold-500);
-  border-radius: 2px;
-}
-
 /* =========================================================
    NAVIGASI
    ========================================================= */
